@@ -1,6 +1,6 @@
 {
-    "version":  "2.7",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v2.7/Setup_Office_Macro_Cleaner_2.7.exe",
-    "sha256":  "9fd4fe08d8e091fc84319dbeaadc91b121f5d289dd67d66bc31c5edaabd39cee",
-    "notes":  "Bản 2.7: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
+    "version":  "2.8",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v2.8/Setup_Office_Macro_Cleaner_2.8.exe",
+    "sha256":  "c3600e60c22faa5bbbda8e5e84c0361a092a6e4ef067bbf016ae40e3661a0cb5",
+    "notes":  "Bản 2.8: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
 }
