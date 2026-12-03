@@ -1,6 +1,6 @@
 {
-    "version":  "2.9",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v2.9/Setup_Office_Macro_Cleaner_2.9.exe",
-    "sha256":  "83dbde0a6ca772f4ed00bedd97fc61e6cd689ac35714a0c8c00313756bda6da0",
-    "notes":  "Bản 2.9: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
+    "version":  "3.0",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v3.0/Setup_VIRUT_MACRO_3.0.exe",
+    "sha256":  "fd9ba73246bb5d7f59c8fbf6e4a2bc103d9c80f4f5e9bf29d46f0b8d57d6ada0",
+    "notes":  "Bản 3.0: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
 }
