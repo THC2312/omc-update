@@ -1,6 +1,6 @@
 {
-    "version":  "3.10",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v3.10/Setup_VIRUT_MACRO_3.10.exe",
-    "sha256":  "a528c8b37b22f07e0b153d2218d500dd6aef5f68081eaf8340be2e6100d9d123",
-    "notes":  "Bản 3.10: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
+    "version":  "3.12",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v3.12/Setup_VIRUT_MACRO_3.12.exe",
+    "sha256":  "ec59b8ff6946f6b9e74dc1543dd96e7b2bb3d50f2245e92e4279bd90ecc7f6c3",
+    "notes":  "Bản 3.12: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
 }
