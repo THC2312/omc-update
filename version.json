@@ -1,6 +1,6 @@
 {
-    "version":  "4.0",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v4.0/Setup_VIRUT_MACRO_4.0.exe",
-    "sha256":  "a43b63bedb70f9649cec6f851e4b7df0ded5b922ceadfd3a21ec0c437773a738",
-    "notes":  "Bản 4.0: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
+    "version":  "4.3",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v4.3/Setup_VIRUT_MACRO_4.3.exe",
+    "sha256":  "fe00ec0ef9af33e02da4ba2a302c585172bffa1aa5977de1fff3ebc6e6a903e2",
+    "notes":  "Bản 4.3: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
 }
