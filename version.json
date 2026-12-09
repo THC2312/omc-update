@@ -1,6 +1,6 @@
 {
-    "version":  "4.3",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v4.3/Setup_VIRUT_MACRO_4.3.exe",
-    "sha256":  "fe00ec0ef9af33e02da4ba2a302c585172bffa1aa5977de1fff3ebc6e6a903e2",
-    "notes":  "Bản 4.3: sửa lỗi chứng chỉ khi cập nhật, thêm Sửa Windows, khôi phục phần mềm bị virus ăn mất, giao diện mới."
+    "version":  "5.2",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.2/Setup_VIRUT_MACRO_5.2.exe",
+    "sha256":  "0f41f3007fca0949134db49709693fee48b1742b010a395a83ee86b44693094d",
+    "notes":  "Bản 5.2: diệt file cứng đầu (nhận diện theo nội dung kể cả đội lốt sai đuôi, cứu file zip hỏng, báo file đặt mật khẩu, báo thật khi bản gốc còn bị khóa), sửa lỗi quét đứng và nút Dừng, quét nhanh hơn."
 }
