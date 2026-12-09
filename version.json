@@ -1,6 +1,6 @@
 {
-    "version":  "4.9",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v4.9/Setup_VIRUT_MACRO_4.9.exe",
-    "sha256":  "3c535f10f5144337ed1cc74d1c05f0e4c3b8c270390fc48b367b391b36a363c1",
-    "notes":  "Bản 4.9: sửa lỗi Permission denied khi thư mục bị chặn ghi (tự lưu bản sạch sang thư mục dự phòng), chống treo khi Word/Excel hiện lỗi VBA, canh mọi ổ cứng, phẫu thuật nhị phân .doc/.xls."
+    "version":  "5.2",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.2/Setup_VIRUT_MACRO_5.2.exe",
+    "sha256":  "0f41f3007fca0949134db49709693fee48b1742b010a395a83ee86b44693094d",
+    "notes":  "Bản 5.2: diệt file cứng đầu (nhận diện theo nội dung kể cả đội lốt sai đuôi, cứu file zip hỏng, báo file đặt mật khẩu, báo thật khi bản gốc còn bị khóa), sửa lỗi quét đứng và nút Dừng, quét nhanh hơn."
 }
