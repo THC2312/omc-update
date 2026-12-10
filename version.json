@@ -1,6 +1,6 @@
 {
-    "version":  "5.2",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.2/Setup_VIRUT_MACRO_5.2.exe",
-    "sha256":  "0f41f3007fca0949134db49709693fee48b1742b010a395a83ee86b44693094d",
-    "notes":  "Bản 5.2: diệt file cứng đầu (nhận diện theo nội dung kể cả đội lốt sai đuôi, cứu file zip hỏng, báo file đặt mật khẩu, báo thật khi bản gốc còn bị khóa), sửa lỗi quét đứng và nút Dừng, quét nhanh hơn."
+    "version":  "5.5",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.5/Setup_VIRUT_MACRO_5.5.exe",
+    "sha256":  "972f8e93b667586f047e671cebc578e7e87501f113101d45fd2a135b968909e0",
+    "notes":  "Bản 5.5: sửa lỗi sập khi khởi động do dữ liệu cấu hình/lịch sử hỏng, hộp thoại lỗi nêu rõ nguyên nhân và chép sẵn vào Clipboard, thêm Xuất báo cáo HTML, hướng dẫn khi Bkav chặn registry, diệt file cứng đầu, quét nhanh hơn."
 }
