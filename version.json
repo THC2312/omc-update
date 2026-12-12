@@ -1,6 +1,6 @@
 {
-    "version":  "5.5",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.5/Setup_VIRUT_MACRO_5.5.exe",
-    "sha256":  "972f8e93b667586f047e671cebc578e7e87501f113101d45fd2a135b968909e0",
-    "notes":  "Bản 5.5: sửa lỗi sập khi khởi động do dữ liệu cấu hình/lịch sử hỏng, hộp thoại lỗi nêu rõ nguyên nhân và chép sẵn vào Clipboard, thêm Xuất báo cáo HTML, hướng dẫn khi Bkav chặn registry, diệt file cứng đầu, quét nhanh hơn."
+    "version":  "5.8",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.8/Setup_VIRUT_MACRO_5.8.exe",
+    "sha256":  "45291caf75783ded41f62c3b6a01dff5a96d359be9ba719f234b1ee889f38d73",
+    "notes":  "Bản 5.8: thêm công cụ Dọn sạch Office để cài lại (lỗi 30015-11, 0-2031), cài lại Windows không mất bản quyền, bỏ thanh trượt ngang và tự thu phóng giao diện, xuất báo cáo HTML, quét nhanh hơn."
 }
