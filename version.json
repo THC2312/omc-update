@@ -1,6 +1,6 @@
 {
-    "version":  "5.8",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v5.8/Setup_VIRUT_MACRO_5.8.exe",
-    "sha256":  "45291caf75783ded41f62c3b6a01dff5a96d359be9ba719f234b1ee889f38d73",
-    "notes":  "Bản 5.8: thêm công cụ Dọn sạch Office để cài lại (lỗi 30015-11, 0-2031), cài lại Windows không mất bản quyền, bỏ thanh trượt ngang và tự thu phóng giao diện, xuất báo cáo HTML, quét nhanh hơn."
+    "version":  "6.0",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0/Setup_VIRUT_MACRO_6.0.exe",
+    "sha256":  "83924a499d6cf9d29faf0b16bbf00af4d950f82ac71b78b79598b22c4a2dbc6b",
+    "notes":  "Bản 6.0: trang Kết quả tách rõ File nhiễm với Macro lạ và nêu nguyên nhân còn file chưa xử lý (kèm nút Gỡ macro lạ), chữ giữ cỡ dễ đọc khi thu nhỏ cửa sổ, công cụ Dọn sạch Office để cài lại, cài lại Windows không mất bản quyền."
 }
