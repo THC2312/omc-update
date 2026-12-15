@@ -1,6 +1,6 @@
 {
-    "version":  "6.0",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0/Setup_VIRUT_MACRO_6.0.exe",
-    "sha256":  "83924a499d6cf9d29faf0b16bbf00af4d950f82ac71b78b79598b22c4a2dbc6b",
-    "notes":  "Bản 6.0: trang Kết quả tách rõ File nhiễm với Macro lạ và nêu nguyên nhân còn file chưa xử lý (kèm nút Gỡ macro lạ), chữ giữ cỡ dễ đọc khi thu nhỏ cửa sổ, công cụ Dọn sạch Office để cài lại, cài lại Windows không mất bản quyền."
+    "version":  "6.0.1",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.1/Setup_VIRUT_MACRO_6.0.1.exe",
+    "sha256":  "6b929e0790e4baa002878ca31d7a8497106f5390a4cf78a23a4707e28896ec32",
+    "notes":  "Bản 6.0.1: gỡ bỏ tính năng \u0027Gỡ + chặn Opera/WPS Office/360 Total Security\u0027 (không còn can thiệp phần mềm khác trên máy khách); bổ sung thêm mã kích hoạt."
 }
