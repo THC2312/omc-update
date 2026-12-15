@@ -1,6 +1,6 @@
 {
-    "version":  "6.0.1",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.1/Setup_VIRUT_MACRO_6.0.1.exe",
-    "sha256":  "6b929e0790e4baa002878ca31d7a8497106f5390a4cf78a23a4707e28896ec32",
-    "notes":  "Bản 6.0.1: gỡ bỏ tính năng \u0027Gỡ + chặn Opera/WPS Office/360 Total Security\u0027 (không còn can thiệp phần mềm khác trên máy khách); bổ sung thêm mã kích hoạt."
+    "version":  "6.0.2",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.2/Setup_VIRUT_MACRO_6.0.2.exe",
+    "sha256":  "74ad7e6441ccbcbfc9af8fa13c10de4bac0302335f52ccce1e083f305ecd6c9a",
+    "notes":  "Bản 6.0.2: app tự gửi kèm Tên khách hàng khi kích hoạt online để Google Sheet tự ghi vào cột \u0027khach\u0027 (cần đã cập nhật Ma.gs mới); không đổi gì về bản quyền/mã kích hoạt đang dùng."
 }
