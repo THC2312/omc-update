@@ -1,6 +1,6 @@
 {
-    "version":  "6.0.2",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.2/Setup_VIRUT_MACRO_6.0.2.exe",
-    "sha256":  "74ad7e6441ccbcbfc9af8fa13c10de4bac0302335f52ccce1e083f305ecd6c9a",
-    "notes":  "Bản 6.0.2: app tự gửi kèm Tên khách hàng khi kích hoạt online để Google Sheet tự ghi vào cột \u0027khach\u0027 (cần đã cập nhật Ma.gs mới); không đổi gì về bản quyền/mã kích hoạt đang dùng."
+    "version":  "6.0.3",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.3/Setup_VIRUT_MACRO_6.0.3.exe",
+    "sha256":  "a7da814e84e0d4e566c0f8ee1b051479fdcaef9b611c362beb8ca829c80c26b3",
+    "notes":  "Bản 6.0.3: thêm nút Sửa nâng cao (kho WMI) trong công cụ \u0027Dọn sạch Office để cài lại\u0027 - dùng khi 4 bước cơ bản chưa hết lỗi cài Office 30015-11, 0-2031 (17002)...; không đổi gì về bản quyền/mã kích hoạt đang dùng."
 }
