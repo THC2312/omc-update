@@ -1,6 +1,6 @@
 {
-    "version":  "6.0.3",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.3/Setup_VIRUT_MACRO_6.0.3.exe",
-    "sha256":  "a7da814e84e0d4e566c0f8ee1b051479fdcaef9b611c362beb8ca829c80c26b3",
-    "notes":  "Bản 6.0.3: thêm nút Sửa nâng cao (kho WMI) trong công cụ \u0027Dọn sạch Office để cài lại\u0027 - dùng khi 4 bước cơ bản chưa hết lỗi cài Office 30015-11, 0-2031 (17002)...; không đổi gì về bản quyền/mã kích hoạt đang dùng."
+    "version":  "6.0.5",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.5/Setup_VIRUT_MACRO_6.0.5.exe",
+    "sha256":  "e321457c59f492f87406535d41ea86cb8645ef5e74c5b4080960dfcc1874b6c7",
+    "notes":  "Bản 6.0.5: nhận diện đúng file OneDrive/SharePoint \u0027chỉ trên đám mây\u0027 (Files On-Demand) và tự động tải về trong lúc Quét+Diệt (1 chạm) thay vì báo nhầm \u0027không phải file Office hợp lệ\u0027 và bỏ qua; không đổi gì về bản quyền/mã kích hoạt đang dùng."
 }
