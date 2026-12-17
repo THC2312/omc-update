@@ -1,6 +1,6 @@
 {
-    "version":  "6.0.5",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.5/Setup_VIRUT_MACRO_6.0.5.exe",
-    "sha256":  "e321457c59f492f87406535d41ea86cb8645ef5e74c5b4080960dfcc1874b6c7",
-    "notes":  "Bản 6.0.5: nhận diện đúng file OneDrive/SharePoint \u0027chỉ trên đám mây\u0027 (Files On-Demand) và tự động tải về trong lúc Quét+Diệt (1 chạm) thay vì báo nhầm \u0027không phải file Office hợp lệ\u0027 và bỏ qua; không đổi gì về bản quyền/mã kích hoạt đang dùng."
+    "version":  "6.0.12",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.12/Setup_VIRUT_MACRO_6.0.12.exe",
+    "sha256":  "efb356c99b9b2649fc10aeda6721809053ba449236c32669760ca42777c59573",
+    "notes":  "Bản 6.0.12: chữ \u0027Liên hệ\u0027/\u0027Cập nhật\u0027 ở thanh trên cùng to hơn và có khung viền riêng cho dễ bấm; trang Liên hệ thêm khung CẢNH BÁO rõ ràng (không dùng bản crack/bẻ khóa); gộp bớt mục trong trang Trợ giúp cho đỡ dư khoảng trống. Không đổi gì về bản quyền/mã kích hoạt đang dùng."
 }
