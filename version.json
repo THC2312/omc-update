@@ -1,6 +1,6 @@
 {
-    "version":  "6.1.1",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.1.1/Setup_VIRUT_MACRO_6.1.1.exe",
-    "sha256":  "de27b24e8d289130fbfbded543124b99ef3f5d2ccd6f01a4b34066d4b47a5d98",
-    "notes":  "Bản 6.1.1: sau khi đã kích hoạt, ô \u0027Mã kích hoạt\u0027 giữ nguyên mã đã nhập và khóa lại (không xóa/sửa được nữa), chỉ còn ô \u0027Tên khách hàng\u0027 sửa được. Không đổi gì về bản quyền/mã kích hoạt đang dùng."
+    "version":  "6.3.3",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.3.3/Setup_VIRUT_MACRO_6.3.3.exe",
+    "sha256":  "8e3abff2434b50d8eaaa66f6fb9f2a4a0a5bfc79d634875eeb3bf52cd8e82035",
+    "notes":  "Bản 6.3.3: tăng cường bảo mật bản quyền - sửa lỗi vô tình để lộ mã kích hoạt chủ dạng thô trong mã nguồn, che các khóa bí mật dùng để cấp \u0027khóa theo máy\u0027 (không còn đọc được bằng strings/giải nén đơn giản), và thêm lớp kiểm tra bản quyền độc lập ngay tại bước diệt macro (không chỉ ở nút bấm) để khó bị bẻ khóa bằng cách sửa 1 hàm kiểm tra duy nhất."
 }
