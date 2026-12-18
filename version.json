@@ -1,6 +1,6 @@
 {
-    "version":  "6.3.3",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.3.3/Setup_VIRUT_MACRO_6.3.3.exe",
-    "sha256":  "8e3abff2434b50d8eaaa66f6fb9f2a4a0a5bfc79d634875eeb3bf52cd8e82035",
-    "notes":  "Bản 6.3.3: tăng cường bảo mật bản quyền - sửa lỗi vô tình để lộ mã kích hoạt chủ dạng thô trong mã nguồn, che các khóa bí mật dùng để cấp \u0027khóa theo máy\u0027 (không còn đọc được bằng strings/giải nén đơn giản), và thêm lớp kiểm tra bản quyền độc lập ngay tại bước diệt macro (không chỉ ở nút bấm) để khó bị bẻ khóa bằng cách sửa 1 hàm kiểm tra duy nhất."
+    "version":  "6.3.7",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.3.7/Setup_VIRUT_MACRO_6.3.7.exe",
+    "sha256":  "e03f76befbc1f8b199fdbb850d3b19d27a1f0ee20eff4086a25f98095e13958f",
+    "notes":  "Bản 6.3.7: ô 1 trong \u0027BƯỚC 2\u0027 trang chủ đổi từ \u0027Lính gác DOCM/XLSM\u0027 sang \u0027Chặn virus lạ gây treo máy/trắng xóa\u0027 (bật/tắt tự rà + xử lý virus lạ), gỡ bỏ khỏi trang Bảo vệ cho khỏi trùng lặp (Lính gác DOCM vẫn còn ở trang Bảo vệ). Chuyển 2 thẻ \u0027Quét file kích hoạt Office (KMS/Crack)\u0027 và \u0027Cách ly file nghi ngờ\u0027 từ trang Bảo vệ sang trang Sửa lỗi Office \u0026 Zalo cho đúng nhóm chức năng."
 }
