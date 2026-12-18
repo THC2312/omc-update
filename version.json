@@ -1,6 +1,6 @@
 {
-    "version":  "6.3.7",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.3.7/Setup_VIRUT_MACRO_6.3.7.exe",
-    "sha256":  "e03f76befbc1f8b199fdbb850d3b19d27a1f0ee20eff4086a25f98095e13958f",
-    "notes":  "Bản 6.3.7: ô 1 trong \u0027BƯỚC 2\u0027 trang chủ đổi từ \u0027Lính gác DOCM/XLSM\u0027 sang \u0027Chặn virus lạ gây treo máy/trắng xóa\u0027 (bật/tắt tự rà + xử lý virus lạ), gỡ bỏ khỏi trang Bảo vệ cho khỏi trùng lặp (Lính gác DOCM vẫn còn ở trang Bảo vệ). Chuyển 2 thẻ \u0027Quét file kích hoạt Office (KMS/Crack)\u0027 và \u0027Cách ly file nghi ngờ\u0027 từ trang Bảo vệ sang trang Sửa lỗi Office \u0026 Zalo cho đúng nhóm chức năng."
+    "version":  "6.4.1",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.4.1/Setup_VIRUT_MACRO_6.4.1.exe",
+    "sha256":  "b600d93718780b7a72711ea8937cf852a13ba6a2239c5b4670fdc9a4214818a1",
+    "notes":  "Bản 6.4.1: Tự động cập nhật và ngăn chặn các loại virus mới nhất qua mạng - hễ 1 file được xác nhận là virus (qua danh sách GitHub/MalwareBazaar/VirusTotal) sẽ được máy TỰ GHI NHỚ để chặn ngay lập tức ở các lần gặp sau, không cần tra mạng lại. Cũng đổi tên \u0027Lính gác DOCM/XLSM\u0027 thành \u0027Lính gác chặn virus\u0027 cho dễ hiểu hơn."
 }
