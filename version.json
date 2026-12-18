@@ -1,6 +1,6 @@
 {
-    "version":  "6.0.12",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.0.12/Setup_VIRUT_MACRO_6.0.12.exe",
-    "sha256":  "efb356c99b9b2649fc10aeda6721809053ba449236c32669760ca42777c59573",
-    "notes":  "Bản 6.0.12: chữ \u0027Liên hệ\u0027/\u0027Cập nhật\u0027 ở thanh trên cùng to hơn và có khung viền riêng cho dễ bấm; trang Liên hệ thêm khung CẢNH BÁO rõ ràng (không dùng bản crack/bẻ khóa); gộp bớt mục trong trang Trợ giúp cho đỡ dư khoảng trống. Không đổi gì về bản quyền/mã kích hoạt đang dùng."
+    "version":  "6.1.1",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.1.1/Setup_VIRUT_MACRO_6.1.1.exe",
+    "sha256":  "de27b24e8d289130fbfbded543124b99ef3f5d2ccd6f01a4b34066d4b47a5d98",
+    "notes":  "Bản 6.1.1: sau khi đã kích hoạt, ô \u0027Mã kích hoạt\u0027 giữ nguyên mã đã nhập và khóa lại (không xóa/sửa được nữa), chỉ còn ô \u0027Tên khách hàng\u0027 sửa được. Không đổi gì về bản quyền/mã kích hoạt đang dùng."
 }
