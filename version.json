@@ -1,6 +1,6 @@
 {
-    "version":  "7.1.0",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.1.0/Setup_THCore_AV_7.1.0.exe",
-    "sha256":  "96644ca94b7e531d17c849917f7f025e41ccde6cbb6614468ccafc6b5e5a1f31",
-    "notes":  "Thêm engine quét virus ClamAV (miễn phí, đóng gói sẵn, tự quét thêm sau khi diệt macro) - phát hiện nhiễm sẽ CÁCH LY, không bao giờ xóa dữ liệu/phần mềm. Kết hợp cùng Windows Defender và dàn AI đọc hiểu mã/lỗi để diệt virus chính xác và phổ biến hơn, nhận diện được nhiều loại virus mới/lạ mà các luật quét thông thường có thể bỏ sót."
+    "version":  "7.1.2",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.1.2/Setup_THCore_AV_7.1.2.exe",
+    "sha256":  "51255e6a573c755927382ba4d08c680799df6d189ff7bfdd25b8080f300aa242",
+    "notes":  "Sửa lỗi QUAN TRỌNG: khi quét máy có rất nhiều file (vài chục nghìn file trở lên), phần mềm có thể bị Windows báo \u0027Not Responding\u0027, đơ hẳn không bấm được tab nào (Công cụ, Liên hệ...) cho tới khi quét xong - do giao diện cố xử lý dồn một lúc quá nhiều cập nhật tiến độ. Đã giới hạn lại, giờ quét bao nhiêu file cũng không còn bị đơ, vẫn bấm chuyển tab được bình thường trong lúc quét."
 }
