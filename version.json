@@ -1,6 +1,6 @@
 {
-    "version":  "6.4.7",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v6.4.7/Setup_VIRUT_MACRO_6.4.7.exe",
-    "sha256":  "c3cbd879aa576b54cd4a0f9a1ba4c6ae7f5c51756c32a57dfb2df92548e7434f",
-    "notes":  "Tự động cập nhật và ngăn chặn các loại virus mới nhất qua mạng - hễ 1 file được xác nhận là virus (qua danh sách GitHub/MalwareBazaar/VirusTotal) sẽ được máy TỰ GHI NHỚ để chặn ngay lập tức ở các lần gặp sau, không cần tra mạng lại."
+    "version":  "7.1.0",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.1.0/Setup_THCore_AV_7.1.0.exe",
+    "sha256":  "96644ca94b7e531d17c849917f7f025e41ccde6cbb6614468ccafc6b5e5a1f31",
+    "notes":  "Thêm engine quét virus ClamAV (miễn phí, đóng gói sẵn, tự quét thêm sau khi diệt macro) - phát hiện nhiễm sẽ CÁCH LY, không bao giờ xóa dữ liệu/phần mềm. Kết hợp cùng Windows Defender và dàn AI đọc hiểu mã/lỗi để diệt virus chính xác và phổ biến hơn, nhận diện được nhiều loại virus mới/lạ mà các luật quét thông thường có thể bỏ sót."
 }
