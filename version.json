@@ -1,6 +1,6 @@
 {
-    "version":  "7.3.1",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.3.1/Setup_THCore_AV_7.3.1.exe",
-    "sha256":  "bc07bafa06cd1396b65496a27a584701d8aa9a843767f859b8b057aada2a667d",
-    "notes":  "Cập nhật 6 ứng dụng AI chủ động phát hiện và diệt virus."
+    "version":  "7.3.4",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.3.4/Setup_THCore_AV_7.3.4.exe",
+    "sha256":  "75cc76fc50c82a7ce88e34dc1c3494037152b2c8b3eea12406524d31c5c93561",
+    "notes":  "Đổi hình nền/icon phần mềm sang dạng hình tròn, phóng to hơn để chữ \"Anti Virus\" bên trong rõ và nổi bật hơn."
 }
