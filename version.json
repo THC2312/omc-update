@@ -1,6 +1,6 @@
 {
-    "version":  "7.1.2",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.1.2/Setup_THCore_AV_7.1.2.exe",
-    "sha256":  "51255e6a573c755927382ba4d08c680799df6d189ff7bfdd25b8080f300aa242",
-    "notes":  "Sửa lỗi QUAN TRỌNG: khi quét máy có rất nhiều file (vài chục nghìn file trở lên), phần mềm có thể bị Windows báo \u0027Not Responding\u0027, đơ hẳn không bấm được tab nào (Công cụ, Liên hệ...) cho tới khi quét xong - do giao diện cố xử lý dồn một lúc quá nhiều cập nhật tiến độ. Đã giới hạn lại, giờ quét bao nhiêu file cũng không còn bị đơ, vẫn bấm chuyển tab được bình thường trong lúc quét."
+    "version":  "7.2.7",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.2.7/Setup_THCore_AV_7.2.7.exe",
+    "sha256":  "4e28cfc087a67fcf0c7eb7e20435daf1bab9bc631ba14ff82350dcc7644c6ec0",
+    "notes":  "Chỉnh lại hình/icon phần mềm: cắt vào gần tâm hơn một chút để chữ \"Anti Virus\" nổi bật rõ hơn trong khung hình."
 }
