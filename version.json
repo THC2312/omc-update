@@ -1,6 +1,6 @@
 {
-    "version":  "8.1.0",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.1.0/Setup_THCore_AV_8.1.0.exe",
-    "sha256":  "7861cf66dc10ae6945cac8024267612d069a4bebdd0367fbf409b85f8747c2ea",
-    "notes":  "Sua loi nhay/chop hinh luc chuyen tab ve \"Quet \u0026 diet virus\" (Trang chu): trang nay co rat nhieu the/nut nen dung lai mat chut thoi gian, truoc do bi lo ra canh khung mau hien truoc, chu hien sau (nhin nhay mat). Gio chup nhanh giao dien cu che tam len tren trong luc dung trang moi, chi bo che khi da dung xong hoan toan - chuyen tab muot hon, khong con nhay."
+    "version":  "8.3.9",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.3.9/Setup_THCore_AV_8.3.9.exe",
+    "sha256":  "904a855e7d511e31e99542c9e9a451547718c6867fb11d93a5530b3c14053f3b",
+    "notes":  "Sua tinh nang \"Bam thang vao folder hien o nhap mat khau\" (ban 8.3.8): gio bam DUP vao se CHI hien o nhap mat khau noi len tren cung, KHONG con mo ca cua so chinh cua phan mem len nua - giong nhu bam vao 1 folder co khoa rieng, khong phai \"mo phan mem\"."
 }
