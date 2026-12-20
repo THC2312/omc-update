@@ -1,6 +1,6 @@
 {
-    "version":  "7.3.10",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.3.10/Setup_THCore_AV_7.3.10.exe",
-    "sha256":  "1501f8b0ae89fe4880e8bfe0365bb79831c2d9fac9ffd4b50a6468a441aa7a69",
-    "notes":  "Tu dong xoa bot thu muc cach ly _CACH_LY con sot lai TU CAC LAN QUET TRUOC, tren dung pham vi dang chon (o C, D, USB... khong chi rieng o C): file nao da co ban sach thay the hop le roi (vd da doi .docm sang .docx) thi ban cach ly (ban goc con macro) chi la du lieu thua, tu xoa luon cho do chiem dung luong o dia do - truong hop khong chac chan khop dung file (bi cach ly toan bo, khong co ban thay the) van duoc giu nguyen, khong dong toi, de khong bao gio mat du lieu oan."
+    "version":  "8.1.0",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.1.0/Setup_THCore_AV_8.1.0.exe",
+    "sha256":  "7861cf66dc10ae6945cac8024267612d069a4bebdd0367fbf409b85f8747c2ea",
+    "notes":  "Sua loi nhay/chop hinh luc chuyen tab ve \"Quet \u0026 diet virus\" (Trang chu): trang nay co rat nhieu the/nut nen dung lai mat chut thoi gian, truoc do bi lo ra canh khung mau hien truoc, chu hien sau (nhin nhay mat). Gio chup nhanh giao dien cu che tam len tren trong luc dung trang moi, chi bo che khi da dung xong hoan toan - chuyen tab muot hon, khong con nhay."
 }
