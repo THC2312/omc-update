@@ -1,6 +1,6 @@
 {
-    "version":  "7.3.4",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.3.4/Setup_THCore_AV_7.3.4.exe",
-    "sha256":  "75cc76fc50c82a7ce88e34dc1c3494037152b2c8b3eea12406524d31c5c93561",
-    "notes":  "Đổi hình nền/icon phần mềm sang dạng hình tròn, phóng to hơn để chữ \"Anti Virus\" bên trong rõ và nổi bật hơn."
+    "version":  "7.3.10",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v7.3.10/Setup_THCore_AV_7.3.10.exe",
+    "sha256":  "1501f8b0ae89fe4880e8bfe0365bb79831c2d9fac9ffd4b50a6468a441aa7a69",
+    "notes":  "Tu dong xoa bot thu muc cach ly _CACH_LY con sot lai TU CAC LAN QUET TRUOC, tren dung pham vi dang chon (o C, D, USB... khong chi rieng o C): file nao da co ban sach thay the hop le roi (vd da doi .docm sang .docx) thi ban cach ly (ban goc con macro) chi la du lieu thua, tu xoa luon cho do chiem dung luong o dia do - truong hop khong chac chan khop dung file (bi cach ly toan bo, khong co ban thay the) van duoc giu nguyen, khong dong toi, de khong bao gio mat du lieu oan."
 }
