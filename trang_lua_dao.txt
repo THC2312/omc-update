@@ -1,0 +1,6 @@
+# DANH SÁCH TRANG LỪA ĐẢO RIÊNG CỦA THIÊN HẢI COMPUTER
+# Mỗi dòng 1 trang. Dán cả đường dẫn cũng được, tiện ích tự lấy phần tên miền.
+# Dòng bắt đầu bằng # là ghi chú. Dòng bắt đầu bằng ! là BỎ CHẶN (dùng khi 1 trang tốt bị chặn nhầm).
+# Ví dụ (đang tắt vì có dấu # ở đầu):
+#   trang-lua-dao.xyz
+#   !trang-tot-bi-chan-nham.vn

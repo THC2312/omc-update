@@ -1,6 +1,6 @@
 {
-    "version":  "8.3.9",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.3.9/Setup_THCore_AV_8.3.9.exe",
-    "sha256":  "904a855e7d511e31e99542c9e9a451547718c6867fb11d93a5530b3c14053f3b",
-    "notes":  "Sua tinh nang \"Bam thang vao folder hien o nhap mat khau\" (ban 8.3.8): gio bam DUP vao se CHI hien o nhap mat khau noi len tren cung, KHONG con mo ca cua so chinh cua phan mem len nua - giong nhu bam vao 1 folder co khoa rieng, khong phai \"mo phan mem\"."
+    "version":  "8.4.5",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.4.5/Setup_THCore_AV_8.4.5.exe",
+    "sha256":  "001d01b36ab16d045bf5c2974e47bb657a6494fb3596ffe8b27876acff9049e4",
+    "notes":  "Tiện ích trình duyệt chặn thêm trang lừa đảo theo danh sách riêng của Thiên Hải Computer, có trang xem thử. Đưa tiện ích trình duyệt vào tab Tiện ích và mật khẩu. Quét file tải về từ tiện ích trình duyệt dành cho bản PRO. Tự cập nhật ngầm khi mở máy. File .docm, .xlsm, .pptm chuyển hẳn sang .docx, .xlsx, .pptx, không còn 2 file trùng tên. Thêm tiện ích Chrome, Cốc Cốc chặn trang lừa đảo và quảng cáo. Sửa lỗi mở trang mật khẩu Chrome, Cốc Cốc. Bỏ chức năng đặt mật khẩu cho folder."
 }
