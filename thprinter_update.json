@@ -1,7 +1,7 @@
 {
-  "version": "2.3.5",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.5/THPrinterTool.exe",
-  "sha256": "846d059870fe26679d14e18be6186784c644b3b9cbc549490c6cc3e99246711d",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.5/THPrinterTool_Setup_v2.3.5.exe",
-  "note": "Tu cap nhat ngam khi mo may; key giu nguyen khi cai lai Windows; ban quyen 150k/1 nam va 300k/vinh vien; ho tro may photo Ricoh, Xerox/Apeos, Toshiba, Canon, Kyocera."
+  "version": "2.3.6",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.6/THPrinterTool.exe",
+  "sha256": "2c8c4a44122e8c670fac57565208c8557fa352302f1e2db5ff8b7596b8d13f6d",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.6/THPrinterTool_Setup_v2.3.6.exe",
+  "note": "Sua loi cai driver treo: them nut Dung, tim Windows Update gioi han 3 phut; tu cap nhat ngam; key giu khi cai lai Windows."
 }
