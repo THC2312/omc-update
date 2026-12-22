@@ -1,7 +1,7 @@
 {
-  "version": "2.3.8",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.8/THPrinterTool.exe",
-  "sha256": "4d162288906eecca3d9ae79c3b12f21848d50eb6bab00fbc4e0ec629681ecc10",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.8/THPrinterTool_Setup_v2.3.8.exe",
-  "note": "Nut Dung huy duoc moi tien trinh; doc danh sach may in nhanh hon, khong treo; bang tong hop loi; tu cap nhat ngam."
+  "version": "2.3.9",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.9/THPrinterTool.exe",
+  "sha256": "b5b6b9000c7d272fd76c016ffd67f5d7e0d35036a6ecc6b7c666b283027fe5db",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.9/THPrinterTool_Setup_v2.3.9.exe",
+  "note": "Doi mat khau chu tiem; on dinh nut Dung va doc may in; tu cap nhat ngam."
 }
