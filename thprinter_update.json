@@ -1,7 +1,7 @@
 {
-  "version": "2.4.7",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.7/THPrinterTool.exe",
-  "sha256": "d690f6883dcb042f74ee63ae125f95a90b00159a918221bf64c103227fa64c81",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.7/THPrinterTool_Setup_v2.4.7.exe",
-  "note": "Khong con treo/khoa app khi dang chay mot viec: van chuyen tab va dung tab khac binh thuong. Hien ten may scan dang cam o tab In scan qua LAN. Kem cai tien 2.4.6 (nut Luu file nhan, huong dan reset Brother)."
+  "version": "2.4.8",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.8/THPrinterTool.exe",
+  "sha256": "373dffdfd6297dcf0c0135f96729cb49342384160ad65f2987bc9dcc90924e86",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.8/THPrinterTool_Setup_v2.4.8.exe",
+  "note": "Scan ngay trong phan mem, khong can mo web: may cam scan bam 'Scan ra PDF'; may khac trong mang bam 'Tim may chu scan' roi 'Scan tu may chu ra PDF'. Scan giua cac may khong con can PIN."
 }
