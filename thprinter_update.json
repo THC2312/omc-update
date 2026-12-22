@@ -1,7 +1,7 @@
 {
-  "version": "2.3.9",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.9/THPrinterTool.exe",
-  "sha256": "b5b6b9000c7d272fd76c016ffd67f5d7e0d35036a6ecc6b7c666b283027fe5db",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.9/THPrinterTool_Setup_v2.3.9.exe",
-  "note": "Doi mat khau chu tiem; on dinh nut Dung va doc may in; tu cap nhat ngam."
+  "version": "2.3.10",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.10/THPrinterTool.exe",
+  "sha256": "f38acd44689c2164310edbd4768e40674d99bd2c4c66364625c19774324f77c8",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.10/THPrinterTool_Setup_v2.3.10.exe",
+  "note": "Sua kich hoat key online (nhung san dia chi may chu, khong can license.cfg); ma may on dinh theo UUID; tu cap nhat ngam."
 }
