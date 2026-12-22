@@ -1,7 +1,7 @@
 {
-  "version": "2.3.6",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.6/THPrinterTool.exe",
-  "sha256": "2c8c4a44122e8c670fac57565208c8557fa352302f1e2db5ff8b7596b8d13f6d",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.6/THPrinterTool_Setup_v2.3.6.exe",
-  "note": "Sua loi cai driver treo: them nut Dung, tim Windows Update gioi han 3 phut; tu cap nhat ngam; key giu khi cai lai Windows."
+  "version": "2.3.7",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.7/THPrinterTool.exe",
+  "sha256": "1b4f28072446b4c7270e2c960bd9f23b797c37c68d42712b77c942d62828ac17",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.7/THPrinterTool_Setup_v2.3.7.exe",
+  "note": "Them Bang tong hop loi may in (xem tat ca loi da tich hop); sua loi cai driver treo; tu cap nhat ngam."
 }
