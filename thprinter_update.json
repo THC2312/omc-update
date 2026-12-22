@@ -1,7 +1,7 @@
 {
-  "version": "2.4.3",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.3/THPrinterTool.exe",
-  "sha256": "973d053eb28482cc1d40440cf38f1b70eaaf4519072881b4ce0734afbf2346bf",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.3/THPrinterTool_Setup_v2.4.3.exe",
-  "note": "Sua loi 'Object reference' khi tu dong cai driver (Windows Update bi chan/null gio bao loi than thien, khong crash). May in da co driver san (vi du HP 1005) thi bao da co driver ngay, khong chay Windows Update, khong cho 3 phut."
+  "version": "2.4.4",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.4/THPrinterTool.exe",
+  "sha256": "99cd17bf2b5ca128df4e86efa75e55e5b667509d1ceef569d1249cccd459032e",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.4/THPrinterTool_Setup_v2.4.4.exe",
+  "note": "Dat ten may cho de nho (tab Gui file qua LAN). Sua danh sach may in bi trong o tab Chia se LAN / In scan qua LAN: gio hien tat ca may in da cai, tu doc lai khi mo tab, them nut Lam moi, va doc danh sach chac chan hon (du phong Get-Printer)."
 }
