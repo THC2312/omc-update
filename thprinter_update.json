@@ -1,7 +1,7 @@
 {
-  "version": "2.4.4",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.4/THPrinterTool.exe",
-  "sha256": "99cd17bf2b5ca128df4e86efa75e55e5b667509d1ceef569d1249cccd459032e",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.4/THPrinterTool_Setup_v2.4.4.exe",
-  "note": "Dat ten may cho de nho (tab Gui file qua LAN). Sua danh sach may in bi trong o tab Chia se LAN / In scan qua LAN: gio hien tat ca may in da cai, tu doc lai khi mo tab, them nut Lam moi, va doc danh sach chac chan hon (du phong Get-Printer)."
+  "version": "2.4.5",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.5/THPrinterTool.exe",
+  "sha256": "cdfdcb48808e32d9d4d8a8042210b52f85f452a1bc408209c9325fc52ec2e7bf",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.5/THPrinterTool_Setup_v2.4.5.exe",
+  "note": "Trang thai may in ro rang: may dang nhan hien 'San sang', may khong nhan hien 'Chua nhan'. Tu doc danh sach may in khi mo cac tab nen may in luon hien, khong con trong. Nhac bat Tu chay cung Windows de moi lan bat may tu chia se lai (ma PIN giu nguyen)."
 }
