@@ -1,7 +1,7 @@
 {
-  "version": "2.4.6",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.6/THPrinterTool.exe",
-  "sha256": "c8e85af3b7be8f5985a457c8c1851657f09f081b8232723cfc8beada8ffbcb01",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.6/THPrinterTool_Setup_v2.4.6.exe",
-  "note": "Gui file qua LAN: moi file nhan duoc co nut 'Luu ve may' va 'Mo' ngay duoi, them nut 'Luu tat ca file da nhan'. Them huong dan reset muc va drum cho cac dong Brother pho bien/moi nhat trong muc Huong dan hang khac."
+  "version": "2.4.7",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.7/THPrinterTool.exe",
+  "sha256": "d690f6883dcb042f74ee63ae125f95a90b00159a918221bf64c103227fa64c81",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.7/THPrinterTool_Setup_v2.4.7.exe",
+  "note": "Khong con treo/khoa app khi dang chay mot viec: van chuyen tab va dung tab khac binh thuong. Hien ten may scan dang cam o tab In scan qua LAN. Kem cai tien 2.4.6 (nut Luu file nhan, huong dan reset Brother)."
 }
