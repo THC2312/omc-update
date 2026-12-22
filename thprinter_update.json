@@ -1,7 +1,7 @@
 {
-  "version": "2.4.5",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.5/THPrinterTool.exe",
-  "sha256": "cdfdcb48808e32d9d4d8a8042210b52f85f452a1bc408209c9325fc52ec2e7bf",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.5/THPrinterTool_Setup_v2.4.5.exe",
-  "note": "Trang thai may in ro rang: may dang nhan hien 'San sang', may khong nhan hien 'Chua nhan'. Tu doc danh sach may in khi mo cac tab nen may in luon hien, khong con trong. Nhac bat Tu chay cung Windows de moi lan bat may tu chia se lai (ma PIN giu nguyen)."
+  "version": "2.4.6",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.6/THPrinterTool.exe",
+  "sha256": "c8e85af3b7be8f5985a457c8c1851657f09f081b8232723cfc8beada8ffbcb01",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.6/THPrinterTool_Setup_v2.4.6.exe",
+  "note": "Gui file qua LAN: moi file nhan duoc co nut 'Luu ve may' va 'Mo' ngay duoi, them nut 'Luu tat ca file da nhan'. Them huong dan reset muc va drum cho cac dong Brother pho bien/moi nhat trong muc Huong dan hang khac."
 }
