@@ -1,7 +1,7 @@
 {
-  "version": "2.3.11",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.11/THPrinterTool.exe",
-  "sha256": "7ac1036f3f3e7248ad3ad1da17d6e1083d527556625f73b821e4100b23a6c3cc",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.11/THPrinterTool_Setup_v2.3.11.exe",
-  "note": "Gui file qua LAN: bo ma PIN giua cac may tinh, giao dien chat nhu Zalo (chon tung may da ket noi de nhan tin / gui file), gui theo tung tin ngan nen khong bi ngat ket noi."
+  "version": "2.4.1",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.1/THPrinterTool.exe",
+  "sha256": "c7ebcc079a96a2ac86015918000f111706e934c58d5da476a10bc73e7ce39495",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.1/THPrinterTool_Setup_v2.4.1.exe",
+  "note": "Sua loi may in tu bao Offline sau khi in: nut Sua bao Offline xoa lenh in ket, tat bidirectional/SNMP va dat dich vu in tu khoi dong lai - khong con phai xoa lenh / khoi dong lai may."
 }
