@@ -1,7 +1,7 @@
 {
-  "version": "2.3.10",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.10/THPrinterTool.exe",
-  "sha256": "f38acd44689c2164310edbd4768e40674d99bd2c4c66364625c19774324f77c8",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.10/THPrinterTool_Setup_v2.3.10.exe",
-  "note": "Sua kich hoat key online (nhung san dia chi may chu, khong can license.cfg); ma may on dinh theo UUID; tu cap nhat ngam."
+  "version": "2.3.11",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.11/THPrinterTool.exe",
+  "sha256": "7ac1036f3f3e7248ad3ad1da17d6e1083d527556625f73b821e4100b23a6c3cc",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.3.11/THPrinterTool_Setup_v2.3.11.exe",
+  "note": "Gui file qua LAN: bo ma PIN giua cac may tinh, giao dien chat nhu Zalo (chon tung may da ket noi de nhan tin / gui file), gui theo tung tin ngan nen khong bi ngat ket noi."
 }
