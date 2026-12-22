@@ -1,6 +1,6 @@
 {
-    "version":  "8.4.5",
-    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.4.5/Setup_THCore_AV_8.4.5.exe",
-    "sha256":  "001d01b36ab16d045bf5c2974e47bb657a6494fb3596ffe8b27876acff9049e4",
-    "notes":  "Tiện ích trình duyệt chặn thêm trang lừa đảo theo danh sách riêng của Thiên Hải Computer, có trang xem thử. Đưa tiện ích trình duyệt vào tab Tiện ích và mật khẩu. Quét file tải về từ tiện ích trình duyệt dành cho bản PRO. Tự cập nhật ngầm khi mở máy. File .docm, .xlsm, .pptm chuyển hẳn sang .docx, .xlsx, .pptx, không còn 2 file trùng tên. Thêm tiện ích Chrome, Cốc Cốc chặn trang lừa đảo và quảng cáo. Sửa lỗi mở trang mật khẩu Chrome, Cốc Cốc. Bỏ chức năng đặt mật khẩu cho folder."
+    "version":  "8.4.9",
+    "url":  "https://github.com/THC2312/omc-update/releases/download/v8.4.9/Setup_THCore_AV_8.4.9.exe",
+    "sha256":  "36e52c58f77df7c6c37c24bc4305b2bbafc35df70884934d6e44d3d429a23d7c",
+    "notes":  "Lính gác canh 24/7 và tự rà các ổ mỗi ngày: chỉ kiểm tra file Word, Excel, PowerPoint mới hoặc vừa sửa, tự diệt macro và lưu file sạch, chạy ngầm, chỉ hiện khi có file nhiễm. Bỏ kiểu tự quét toàn bộ máy kèm Defender, ClamAV, KVRT mỗi ngày để không làm đầy ổ C. Tự dọn dữ liệu tạm của KVRT, ClamAV và bộ nhớ đệm quét. Thêm mục Cứu file Office: kiểm tra file hỏng, tách tài liệu còn lại trong file hỏng, quét cả ổ hoặc USB tìm lại file đã mất. Mỗi lần quét mở một cửa sổ riêng, quét nhiều thư mục cùng lúc."
 }
