@@ -1,7 +1,1 @@
-{
-  "version": "2.4.9",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.9/THPrinterTool.exe",
-  "sha256": "a62e2141c6d36b3260122db825650d554cda7682b41aa2e42683f6eefbace843",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.4.9/THPrinterTool_Setup_v2.4.9.exe",
-  "note": "Sua thong bao gay nham khi bat scan qua mang: may tinh khac dung thang trong tool (Tim may chu scan -> Scan tu may chu ra PDF), chi dien thoai moi can mo web nhap PIN."
-}
+{"version":"2.5.0","exe":"https://github.com/THC2312/omc-update/releases/download/thp-v2.5.0/THPrinterTool.exe","sha256":"5fc8b48426e2de8e560b2c7954f17f6d1f0adc67d4e8f4f2b1f9df040b475125","setup":"https://github.com/THC2312/omc-update/releases/download/thp-v2.5.0/THPrinterTool_Setup_v2.5.0.exe","note":"Tu bat Tu chay cung Windows khi bat chia se - bat may len la in va scan duoc ngay, khong can chia se lai. Giao dien cuon duoc khi thu nho cua so."}
