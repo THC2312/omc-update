@@ -1,0 +1,8 @@
+{
+  "version":"2.1.0",
+  "exe":"https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
+  "sha256":"cee7612a8fd68268127bcd895d1f49da7e8e22e41bc31d09433d3281e6afafe7",
+  "sig":"TvHQoOQkByvis44d9ZOqJ2p+gXyJHTiFl66RZLht4AyS1EWq9sAVmSQlagTSZ2CM3rm9oMpDwd4WAWdLCNodz48K3/wSAge1S6IhAcIrjUJajXrEtURP8P0TQ75iq8o79q1Yx2a61Gb3lewMBYa8PjZ5MEUa1Gy672ckzenne+27JPwZW+ND/JMTtnsSqi2QuznOHd4xj4hii0FWo/Fmgj2+1lAKzbdDkFpAPNQRzP0Zpaw4JPhk/FRVUB9meDUM9wPdg2s8pLd79JPpl7+RVur3IMipsDhGY7vIsvSXMj16oVPLIkUALZFEN+uaq3AfuEkvi39M/BYSgxK0MRDc9w==",
+  "note":"THRecovery 2.1: sửa ổ báo cần format, cứu file mất từ lâu qua nhiều lần format, RAID, NAS, bản chụp Windows, sửa ảnh/video/Office. Chống sửa file, khóa theo máy.",
+  "key_url":""
+}
