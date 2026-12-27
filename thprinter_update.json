@@ -1,8 +1,8 @@
 {
-  "version": "2.9.3",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.3/THPrinterTool.exe",
-  "sha256": "8c5be169b4e70ec25e5ba85e2a33077f21fc7eb0142b0bc11cbb3373f2119eb8",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.3/THPrinterTool_Setup_v2.9.3.exe",
-  "note": "Them tab rieng Cai driver may scan: HP ScanJet, Canon, Epson, Brother, Fujitsu/ScanSnap, Kodak, Plustek... May scan dang cam tu cai qua Windows Update.",
+  "version": "2.9.4",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.4/THPrinterTool.exe",
+  "sha256": "bb3554fc371e6079ba24a2b369ecf4b852261a6a7aefe44c4a219914854053ba",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.4/THPrinterTool_Setup_v2.9.4.exe",
+  "note": "Nut Sua treo cua so trang thai: 1 lan bam dong cua so treo + xoa lenh ket + tat ho tro 2 chieu + don may in nhan ban (Copy). Khac phuc Canon LBP2900/3000 treo Getting Status.",
   "ai": "https://script.google.com/macros/s/AKfycbxQnzTLr7YALnSeGheXZ3LmnITnLK6qKalAmKl_ge5ukAZsmihrXkg9mVh0o_2ihXg-/exec"
 }
