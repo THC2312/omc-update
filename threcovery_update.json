@@ -1,8 +1,8 @@
 {
-  "version":"2.1.0",
+  "version":"2.1.1",
   "exe":"https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
-  "sha256":"cee7612a8fd68268127bcd895d1f49da7e8e22e41bc31d09433d3281e6afafe7",
-  "sig":"TvHQoOQkByvis44d9ZOqJ2p+gXyJHTiFl66RZLht4AyS1EWq9sAVmSQlagTSZ2CM3rm9oMpDwd4WAWdLCNodz48K3/wSAge1S6IhAcIrjUJajXrEtURP8P0TQ75iq8o79q1Yx2a61Gb3lewMBYa8PjZ5MEUa1Gy672ckzenne+27JPwZW+ND/JMTtnsSqi2QuznOHd4xj4hii0FWo/Fmgj2+1lAKzbdDkFpAPNQRzP0Zpaw4JPhk/FRVUB9meDUM9wPdg2s8pLd79JPpl7+RVur3IMipsDhGY7vIsvSXMj16oVPLIkUALZFEN+uaq3AfuEkvi39M/BYSgxK0MRDc9w==",
-  "note":"THRecovery 2.1: sửa ổ báo cần format, cứu file mất từ lâu qua nhiều lần format, RAID, NAS, bản chụp Windows, sửa ảnh/video/Office. Chống sửa file, khóa theo máy.",
+  "sha256":"f9d843f279404b1aadbd0d75af3e8a354987bebcb3134b423030a662bac37ba3",
+  "sig":"PvwGj4fkKrNOtjB750jn2upSkOK60ulb3HmyrR6qtC008yJWYjh+nVkJ2zldRX3gmjlF9JPjISWOgJY3x1jRPj4oEw+r4HHjbGeltOn1nJp7amUZQxA5+Lx1e4eo0QCNP4tYlcwGQtepjKvQ938SFcd/rQtmtbq2y97YjITrP+leh2+zekYupCQIJgkhXSHDGFvoE0r0b8thDHDRDyCL9y+B25WkQND3OY/ED50kbYo4DKopKj7lwklw/q5Wn0eDX5QNR3K/kt36lTACF83yfL2BPXbxSSWUrIDAM1afWiBVUgiVRQ/zRbnsxmJxq4fpXAyLfyizh88z/8zG2iPriw==",
+  "note":"THRecovery 2.1.1: doc va cuu o SSD/NVMe, luu key sang o D de cai lai may van con, tu kich hoat lai; them canh bao ban quyen; tu cap nhat khong can cai dat.",
   "key_url":""
 }
