@@ -1,8 +1,8 @@
 {
-  "version": "2.2.2",
+  "version": "2.3.0",
   "exe": "https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
-  "sha256": "3429e37ca546f845bdcd0635fdb5c154fba31bbe661e5ca59d5795f190b63cd9",
-  "sig": "dQVvyMGryig1HlpuCzfftapVPrv8SugHbIJr2YtGWgwVRWtTgGwL5G2NjDnskSlqjeHfQ3Uwrqz55QPE1DQ6otoADe5XBYQIG0qr3CcgLwnhvFCZmsZOcQ9Jx7tdEHA0zT7MsiHahno3EyP2oqGfNuW+uS1gUfnX5XBQuPCY0+4Z8UVFBA1La/3ax22uwLw0NmwAxrO92rjoEO6XG+sIqCbpdKZJ0z7HRZc3FMRnId91z0HD0iEuLGuJ0g4oHxR+7cecqWWJ6kPP/P559CGzOnk3c7lWgS0buEEpPgBf7AJNhW9Fyc+hMkEzY4e6wEc2uB9culKIpGAXNAhWE8Om1A==",
-  "note": "THRecovery 2.2.2: bo gia trong phan Huong dan; cong cu Cuu du lieu dam may (OneDrive, Google Drive); doc o Mac APFS, nhan dien HFS+/ReFS; tu sua file khi cuu; o nhieu TB.",
+  "sha256": "0f1c6dfb8d5c1b18c3976a114c877a78e4ac5e5fd07941e58835654b75504903",
+  "sig": "AH41mgGSpGjvQ9wvR8Ljr1gVq9T63QyZv5CpT8WqQyUvXwYsWzbMsWnbbMjnuYqkM8RsufICLMS8SuSbNqTPHF9a3F9WbYjAFpn2mD/Cv8aEtCJkRGoGg2r4WjITdJYcWIcmBWeRHxKLqX1NgVOQjfgZ8EketGmzLGsoY5qg+gYX51jfOm/LdTsb9E/iqXy9bEY/ZMxaYEZ/3byGzFMeFgjgs3y3hnOTm5+n5lN3WkC/0aT+2S0YxAYeeCfcjZBH0/WLU86CQUeVW3OjyLNzqyl1O3zwT/XeGwdNOQDVZ2a8tML4f4tByq1tyZ/nZIu3QAmgD41xlu7uIIyZWl2EnQ==",
+  "note": "THRecovery 2.3.0: them Clone o sang o khac (sao chep nguyen o, chiu bad sector); cong cu Cuu du lieu dam may; doc o Mac APFS, nhan dien HFS+/ReFS; tu sua file khi cuu; o nhieu TB.",
   "key_url": "https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
 }
