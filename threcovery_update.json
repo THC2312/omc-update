@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
-  "exe": "https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
-  "sha256": "f9d843f279404b1aadbd0d75af3e8a354987bebcb3134b423030a662bac37ba3",
-  "sig": "PvwGj4fkKrNOtjB750jn2upSkOK60ulb3HmyrR6qtC008yJWYjh+nVkJ2zldRX3gmjlF9JPjISWOgJY3x1jRPj4oEw+r4HHjbGeltOn1nJp7amUZQxA5+Lx1e4eo0QCNP4tYlcwGQtepjKvQ938SFcd/rQtmtbq2y97YjITrP+leh2+zekYupCQIJgkhXSHDGFvoE0r0b8thDHDRDyCL9y+B25WkQND3OY/ED50kbYo4DKopKj7lwklw/q5Wn0eDX5QNR3K/kt36lTACF83yfL2BPXbxSSWUrIDAM1afWiBVUgiVRQ/zRbnsxmJxq4fpXAyLfyizh88z/8zG2iPriw==",
-  "note": "THRecovery 2.1.1: doc va cuu o SSD/NVMe, luu key sang o D de cai lai may van con, tu kich hoat lai; them canh bao ban quyen; tu cap nhat khong can cai dat.",
-  "key_url": "https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
+  "version":"2.2.0",
+  "exe":"https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
+  "sha256":"9bfac1856a43b67127023834a9bde64947403241284e43788f797b4975de920e",
+  "sig":"fxZUpTPgmzrokIZOcjSvKJFVRJbDagj0cipuZrgdAJCaNQBb2U3NxGdxq1O0YYA0Pyj/pTei9DFBiCjHq4bxF1gSl11xe2/lx2vmQo8vS554rcrx44aoQP/FXXcOPB6X2SpbRAR9cpf23gpDeltEQeqVmQf1mwduuPPRaj+cnwbiMjYjkJW7LunUylI0NnK9aIeXCg3lqZfuPPTuwXzQl9XAsfL6LUCOEMzYfRjnYWwqs8XHjrvwFhllVTbayYHFX1La9jayvACXsno0As/DzfXlm66UNG+nvxX+zXzfnmSVBZJqR8S79tXvESJFrbWgMerzbS+y0zL78uSZ4AyEMQ==",
+  "note":"THRecovery 2.2.0: doc o Mac (APFS) lay lai dung ten/thu muc, nhan dien HFS+ va ReFS; tu sua file anh/Office hong ngay khi cuu; canh bao SSD; ho tro o dung luong lon nhieu TB.",
+  "key_url":"https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
 }
