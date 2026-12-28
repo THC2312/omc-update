@@ -1,8 +1,8 @@
 {
-  "version": "2.3.1",
-  "exe": "https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
-  "sha256": "f155d6a5a36b283667a241c2992cf1759996728a6af4e121c5536ce87cbe0518",
-  "sig": "GVX2/H+xeECi7aZc7UQnMkd1uDBvmI5tRdrzkNP8qj8ceG7GpULqnhTGAXwbz5/5RdSB2dQjY50cNTaDT1KoSAtt3H5Ec75pgRidN2zblYkVRnoVOVZ48EB35+8enie++XP5DCQxnU1NYSZDQUcJ7NUXTL0X0MtvG83sSRJleKjL9PbXkPsfL6MXM1fXvyT8GkftLcF5oNetZJQDqsCjyFL33W5RorI0N8kUB+MwMPX6iQeKRBLkZj/TzcZlxXRzNlw2O41/SU+o38wSMFLGsjHyKWsgdpcI6H06tu9/NfqWf6GpqP31ykw7LU4FHLxQw4Yc+MkR0W3684qv+0gV4Q==",
-  "note": "THRecovery 2.3.1: xem truoc nhieu dinh dang hon (PDF, RTF, OpenOffice, ma nguon, phu de...); Clone o sang o khac; cong cu Cuu du lieu dam may; doc o Mac APFS; tu sua file khi cuu; o nhieu TB.",
-  "key_url": "https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
+  "version":"2.4.0",
+  "exe":"https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
+  "sha256":"8a0cd446e062dcd0bfdc45511d20491f2fb2f96f14f920c00f3ddaf7d382c0be",
+  "sig":"fyKrSFhEJ+SkVdTKzxvJptOj3yqiCJRrJ9DILZNm7tf/P9QtIaXZwt/tgJwd/0DrYhUJVqU2+evLRhM0lOfu766rDl/6/5omYShNCZTMBHgG5ci2KrfFFCmwvmFql8wqiSRPE7ckPnOR8rUxWco4OwgwYLtg0QCQeZTUfTuACWu/Eu6Pepn3L5zVnh/qQw+kv2M+bWrV2VSsYHw7izdDm14OpH69byfkRHC9tAuG1GmsC13qWc6v+RbMfI0i0fJPJo8qFeJ+mNoeC8ZZFe+VE5H+mGa8CHsbxc8g7LHPV8CBH2J541CffHczMeljhGPpco6dlu6nqXIuKgodp2tiCw==",
+  "note":"THRecovery 2.4.0: tu phat hien o bad/yeu khi quet va tu tao anh roi cuu tu anh (an toan cho o dang hong); them nut Cuu o bad tu dong; giu nguyen moi tinh nang 2.3.x.",
+  "key_url":"https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
 }
