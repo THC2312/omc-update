@@ -1,8 +1,8 @@
 {
-  "version": "2.9.5",
-  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.5/THPrinterTool.exe",
-  "sha256": "60b04d3fa547639199d903ce5fb722aaeb5a7f80c1d80cd29a362403c2c1948a",
-  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.5/THPrinterTool_Setup_v2.9.5.exe",
-  "note": "Tab Cai driver may in hien dung ten model (lay tu hang doi in tren cong). Don may in nhan ban (Copy) xoa thang moi ban Copy ke ca khi may khong cam.",
+  "version": "2.9.6",
+  "exe": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.6/THPrinterTool.exe",
+  "sha256": "16f984f858165601f223067cb076477b75f200827c86dedffdb4b46851dc2522",
+  "setup": "https://github.com/THC2312/omc-update/releases/download/thp-v2.9.6/THPrinterTool_Setup_v2.9.6.exe",
+  "note": "Tu tai driver, tu tao cong va tu them may in, may photo vao Windows (Devices and Printers). Nhan dung may USB chua co driver that, khong tao ban trung, bao dung ket qua.",
   "ai": "https://script.google.com/macros/s/AKfycbxQnzTLr7YALnSeGheXZ3LmnITnLK6qKalAmKl_ge5ukAZsmihrXkg9mVh0o_2ihXg-/exec"
 }
