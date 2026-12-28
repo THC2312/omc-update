@@ -1,8 +1,8 @@
 {
-  "version":"2.4.0",
+  "version":"2.4.1",
   "exe":"https://github.com/THC2312/omc-update/raw/main/THRecovery.exe",
-  "sha256":"8a0cd446e062dcd0bfdc45511d20491f2fb2f96f14f920c00f3ddaf7d382c0be",
-  "sig":"fyKrSFhEJ+SkVdTKzxvJptOj3yqiCJRrJ9DILZNm7tf/P9QtIaXZwt/tgJwd/0DrYhUJVqU2+evLRhM0lOfu766rDl/6/5omYShNCZTMBHgG5ci2KrfFFCmwvmFql8wqiSRPE7ckPnOR8rUxWco4OwgwYLtg0QCQeZTUfTuACWu/Eu6Pepn3L5zVnh/qQw+kv2M+bWrV2VSsYHw7izdDm14OpH69byfkRHC9tAuG1GmsC13qWc6v+RbMfI0i0fJPJo8qFeJ+mNoeC8ZZFe+VE5H+mGa8CHsbxc8g7LHPV8CBH2J541CffHczMeljhGPpco6dlu6nqXIuKgodp2tiCw==",
-  "note":"THRecovery 2.4.0: tu phat hien o bad/yeu khi quet va tu tao anh roi cuu tu anh (an toan cho o dang hong); them nut Cuu o bad tu dong; giu nguyen moi tinh nang 2.3.x.",
+  "sha256":"51d6afc85e7bad8bd6f89e6a90410c55329a9b478b8c7c43a3d77164c47a8ee8",
+  "sig":"oIRmM6faEX5ntXc8w1lZXh+i8gWom4M0z7WrRM1teJ/a+XofelfvFsQjQyGH2bKzQdbDWpnhKLQ2rdIcuqsjdYV5IpHubjK+Zj8gzHS7wlJ/rgl3mS9fgqrD11Nd7GipmDqc7ApOQwZ+5GIYaR5BaKanxaSaMeun1ZLY8U4V1KeHV+j7ihDgyqUrcusdRs2c5/rNeDCOv16o19kw/+PqKAiENJuP24Y/5D2QTo16O1K3wRXDG9HSy61PqJiux3NRMsmlhwoUrLs8jvf85jyIroT0FiEYqCVtYNUJKw4ZCx8iMIYJmEkqFc/ws3kNKauHci0vbG66YYDh3efbajRMcQ==",
+  "note":"THRecovery 2.4.1: logo moi (dia cung + TH); tu phat hien o bad/yeu va tu tao anh roi cuu tu anh; giu nguyen moi tinh nang truoc.",
   "key_url":"https://script.google.com/macros/s/AKfycbwWjYwlCtbmsQ6kOd9g3VqeHny6dYgkk5cw_RR7u23rpjClrebwPx9oTxj6CTraIcx46A/exec"
 }
